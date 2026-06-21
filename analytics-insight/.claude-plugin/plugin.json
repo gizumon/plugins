@@ -1,0 +1,11 @@
+{
+  "name": "analytics-insight",
+  "version": "1.0.0",
+  "description": "Google Analytics MCP を使ってサービスのユーザー動向・SEO・機能エンゲージメントを分析するプラグイン。trip-planner 向けに最適化。",
+  "author": {
+    "name": "sekikawa"
+  },
+  "license": "MIT",
+  "keywords": ["analytics", "google-analytics", "seo", "user-behavior", "trip-planner"],
+  "mcpServers": "./../.mcp.json"
+}

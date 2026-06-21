@@ -1,0 +1,6 @@
+{
+  "analytics-mcp": {
+    "command": "pipx",
+    "args": ["run", "analytics-mcp"]
+  }
+}

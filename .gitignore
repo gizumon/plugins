@@ -1,0 +1,20 @@
+# ユーザー固有の設定ファイル（機密情報を含む可能性があるため除外）
+.claude/*.local.md
+.claude/*.local.json
+*.local.json
+*.local.md
+
+# 環境変数ファイル
+.env
+.env.*
+!.env.example
+
+# サービスアカウントキー・認証情報
+*.json.key
+service-account*.json
+credentials*.json
+*-service-account.json
+client_secret*.json
+
+# macOS
+.DS_Store

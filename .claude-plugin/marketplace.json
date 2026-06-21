@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gizumon-plugins",
+  "description": "gizumon's Claude Code plugins",
+  "owner": {
+    "name": "gizumon"
+  },
+  "plugins": [
+    {
+      "name": "analytics-insight",
+      "description": "Google Analytics MCP を使って trip-planner サービスのユーザー動向・SEO・機能エンゲージメントを分析するプラグイン",
+      "author": {
+        "name": "gizumon"
+      },
+      "category": "analytics",
+      "source": "./analytics-insight"
+    }
+  ]
+}
